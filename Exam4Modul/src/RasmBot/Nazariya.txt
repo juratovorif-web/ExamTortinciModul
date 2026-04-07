@@ -1,0 +1,16 @@
+﻿Sovol 1 
+Heep dagi LOH dasturda xotirani bowqariwini tezlawtriw ucun kere
+wunda Garbge Colectorni yuklamasini kaytiriw xar safar kicik objectlani tozalaganda
+ogr cod laga temastan otb ketadi
+
+Sovol 2
+Stream bu malumotlani oqiw ucun yoki yoziw ucun yol masalan
+fayldan oqiw faylaga yoziw internetdan kegan malumotla
+streamla 3 turi bor 1️ FileStream fayla blan iwlidi : 2 MemoryStream Ram icida iwlidi: 3 StreamReader oson oqidi
+
+Sovol 3
+Exsention metodla dasturimza iwlavotkanda beradigan xatola 3 ta metodi for yani wu yolla blan xatolilani uwimiza 
+1 try xato otiwi bogan coddi wuyoga yozamiza 
+2 catch agar try icidi xato wuyoga tuwsa datur toxtab qomidi buyoda xattolikni uwab qolamiza 
+3 finaly xato boladimi yomi bu blok oxirda iwlidi faylni yopiw ucun masalan 
+
